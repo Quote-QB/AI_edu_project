@@ -23,8 +23,8 @@
 ### user_item_emb
 - 功能：用户课程行为序列嵌入生成  
 - 输入数据：  
-  -"course_item_embs.h5",
-  -"user_item_interact":"user_item_interact.h5",  
+  - `course_item_embs.h5`
+  - `user_item_interact":"user_item_interact.h5`  
 - 输出结果：  
   - `user_item_emb.h5`
 - 说明：将用户课程序列编码为固定维度向量，用于专业匹配  
