@@ -7,7 +7,7 @@
 - 输入数据：  
   - `majors_hierarchy.xlsx`（专业层级结构、专业名称、简介、培养目标、培养方案文本）  
 - 输出结果：  
-  - `level1_embs.h5`（一级专业语义中心向量）  `level2_embs.h5`（二级分流专业语义中心向量）`level3_embs.h5`（三级学科语义中心向量）  
+  - `level1_embs.h5`（大类专业）  `level2_embs.h5`（分流专业）`level3_embs.h5`（三级学科）  
 - 说明：基于BERT生成固定维度专业嵌入，构建三级专业语义知识库  
 
 ### check_data
