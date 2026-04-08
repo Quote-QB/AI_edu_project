@@ -35,7 +35,7 @@
   - `level1_embs.h5`、`level2_embs.h5`、`level3_embs.h5`  
   - `user_item_emb.h5`  
 - 输出结果：  
-  - `user_level1_top5.h5`  
-  - `user_level2_top5.h5`  
-  - `user_level3_top5.h5`  
+  - `user_level1_top10.h5`  
+  - `user_level2_top10.h5`  
+  - `user_level3_top10.h5`  
 - 说明：计算课程嵌入与各层级专业嵌入的余弦相似度，输出每个学生在三级专业体系下的Top5专业向量  
