@@ -39,4 +39,3 @@
   - `user_level2_top5.h5`  
   - `user_level3_top5.h5`  
 - 说明：计算课程嵌入与各层级专业嵌入的余弦相似度，输出每个学生在三级专业体系下的Top5专业向量  
-<img width="415" height="696" alt="image" src="https://github.com/user-attachments/assets/6f8fadde-04da-4736-8c96-f4a7319d1e2a" />
